@@ -1,0 +1,2 @@
+# Bank-App
+pratice assignment
